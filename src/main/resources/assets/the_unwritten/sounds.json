@@ -1,0 +1,14 @@
+{
+  "camera_shutter": {
+    "subtitle": "A camera shutter clicks",
+    "sounds": [{ "name": "the_unwritten:camera_shutter", "stream": false }]
+  },
+  "extra_step": {
+    "subtitle": "A second footstep follows",
+    "sounds": [{ "name": "the_unwritten:extra_step", "stream": false }]
+  },
+  "surveyed": {
+    "subtitle": "Something records the room",
+    "sounds": [{ "name": "the_unwritten:surveyed", "stream": false }]
+  }
+}

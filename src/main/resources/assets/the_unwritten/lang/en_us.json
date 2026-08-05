@@ -1,0 +1,10 @@
+{
+  "item.the_unwritten.instant_camera": "Instant Camera",
+  "item.the_unwritten.unwritten_photo": "Unwritten Photograph",
+  "item.the_unwritten.surveyor_note": "Surveyor's Note",
+  "block.the_unwritten.false_door": "Door That Wasn't There",
+  "entity.the_unwritten.surveyor": "The Surveyor",
+  "message.the_unwritten.camera.empty": "The camera found nothing. That does not mean nothing was there.",
+  "message.the_unwritten.camera.revealed": "The photograph developed incorrectly.",
+  "message.the_unwritten.status": "Stage: %s | pressure: %s | nights: %s | photographs: %s"
+}

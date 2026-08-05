@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="[52,)"
+license="MIT"
+
+[[mods]]
+modId="the_unwritten"
+version="0.1.0"
+displayName="The Unwritten"
+logoFile="icon.png"
+authors="The Unwritten contributors"
+displayTest="MATCH_VERSION"
+description='''
+The world changes whenever you are not looking.
+
+The Surveyor learns where you sleep, how you build, and whether you investigate the sounds behind you. An instant camera reveals what normal sight cannot, but every photograph teaches it more.
+'''
+
+[[dependencies.the_unwritten]]
+modId="forge"
+mandatory=true
+versionRange="[52.1.0,53)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.the_unwritten]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.21.1,1.21.2)"
+ordering="NONE"
+side="BOTH"
